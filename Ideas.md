@@ -10,3 +10,9 @@ fortune for android - try coding one like fortune for linux as beginning step. -
 
 # tenth?
 Neverball, will use accelerometer and other graphical interfaces.
+
+
+END--
+Training Site:
+
+https://developer.android.com/training/index.html
